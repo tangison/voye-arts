@@ -101,3 +101,11 @@ Shown as pending on the stationery, and deliberately not invented on the page:
 - Fixed physical address when the client is back in the country; the footer
   currently shows only the postal box from the pack
 - Domain: the page assumes `voyearts.com` (canonical + Open Graph URLs)
+
+---
+
+## Built by Tangison
+
+Website designed and built by [Tangison](https://tangison.com) — Tangison Studio, Windhoek, Namibia.
+
+**Website:** [tangison.com](https://tangison.com) · **Studio:** [studio.tangison.com](https://studio.tangison.com)
